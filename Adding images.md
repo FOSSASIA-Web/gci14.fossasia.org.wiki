@@ -1,7 +1,7 @@
-## Adding images
-
 FOSSASIA invites all students to work on tasks mentored by itself. If you're the student you can add your name and photo to [FOSSASIA's website](http://fossasia.github.io/) by uploading image and editing index.html file. 
 There you can see [guidelines](http://www.google-melange.com/gci/task/view/google/gci2014/4526650616184832) . Below there's simple instruction:
+
+## Linux/Mac users
 
 1. Sign up or login into [GitHub](http://github.com/)
 
@@ -35,7 +35,7 @@ URL of main FOSSASIA's website: http://fossasia.org/
 FOSSASIA's Facebook: http://facebook.com/fossasia  
 FOSSASIA's Twitter: http://twitter.com/fossasia  
 
-## Installing GitHub on Windows
+## Windows Users
 1) Signup for a [GitHub account](https://www.github.com) , or Login if you already have one.
 
 2)	Download the setup for GitHub from [Windows GitHub](https://windows.github.com/)
