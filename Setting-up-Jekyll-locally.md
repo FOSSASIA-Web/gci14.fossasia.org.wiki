@@ -24,4 +24,4 @@ If you encounter `SSL_connect returned=1 errno=0 state=SSLv3 read server certifi
 During `bundle install`, if you encounter `Gem::InstallError: The 'RedCloth' native gem requires installed build tools.` As told by the insructions, you can download DevKit from http://rubyinstaller.org/downloads and follow the instructions at http://github.com/oneclick/rubyinstaller/wiki/Development-Kit
 
 If you see `Gem::Ext::BuildError: ERROR: Failed to build gem native extension.` and <br />`An error occurred while installing rdiscount (2.1.7), and Bundler cannot
-continue.` <br />`Make sure that 'gem install rdiscount -v '2.1.7'' succeeds before bundling.` <br />You should try to run `gem install rdiscount -v`, sometimes it would succeed and bundilng could continue successfully.
+continue.` <br />`Make sure that 'gem install rdiscount -v '2.1.7'' succeeds before bundling.` <br />You should try to run `gem install rdiscount -v`, sometimes it would succeed and bundling could continue successfully.
