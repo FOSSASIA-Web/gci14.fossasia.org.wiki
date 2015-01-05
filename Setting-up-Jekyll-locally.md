@@ -23,6 +23,8 @@ Inside the project folder, run `npm install`. Then install Gulp http://gulpjs.co
 
 After that, run `gulp`. Now you are linting using the configuration inside gulpfile.js (and .jscsrc) exactly the way travis does it.
 
+Note: In Windows, if you create .jscsrc directly you will be prompted that it does not contain a filename. To create .jscsrc, you can run `touch .jscsrc` in git bash. Alternatively, you can find the solution in this [question](http://superuser.com/questions/64471/create-rename-a-file-folder-that-begins-with-a-dot-in-windows).
+
 ### Common errors
 
 If you encounter `SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed `, you can change `source 'https://rubygems.org'` into `source 'https://rubygems.org'` in Gemfile. If the problem still exists, you can take a look at this stakeoverflow question about [Certificate Verify Failed](http://stackoverflow.com/questions/27262582/i-get-certificate-verify-failed-on-installing-bundler-for-ruby-on-rails-on-wi)
