@@ -17,7 +17,7 @@ Next, navigate to the fossasia.github.io directory, where the Gemfile is located
 
 When you succeed, you should see at the end of your command lines <br />`Using bundler 1.7.11` <br />`Your bundle is complete!` <br />`Use 'bundle show [gemname]' to see where a bundled gem is installed.` <br />Run `bundle exec jekyll serve` and the repo will be compiled and run just like Github would do. Visit localhost:4000 to see your page. 
 
-### Common difficulties encountered
+### Common errors
 
 If you encounter `SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed `, you can change `source 'https://rubygems.org'` into `source 'https://rubygems.org'` in Gemfile. If the problem still exists, you can take a look at this stakeoverflow article about [Certificate Verify Failed](http://stackoverflow.com/questions/27262582/i-get-certificate-verify-failed-on-installing-bundler-for-ruby-on-rails-on-wi)
 
