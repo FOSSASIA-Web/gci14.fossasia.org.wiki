@@ -19,7 +19,7 @@ When you succeed, you should see at the end of your command lines <br />`Using b
 
 ### Common errors
 
-If you encounter `SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed `, you can change `source 'https://rubygems.org'` into `source 'https://rubygems.org'` in Gemfile. If the problem still exists, you can take a look at this stakeoverflow article about [Certificate Verify Failed](http://stackoverflow.com/questions/27262582/i-get-certificate-verify-failed-on-installing-bundler-for-ruby-on-rails-on-wi)
+If you encounter `SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed `, you can change `source 'https://rubygems.org'` into `source 'https://rubygems.org'` in Gemfile. If the problem still exists, you can take a look at this stakeoverflow question about [Certificate Verify Failed](http://stackoverflow.com/questions/27262582/i-get-certificate-verify-failed-on-installing-bundler-for-ruby-on-rails-on-wi)
 
 During `bundle install`, if you encounter `Gem::InstallError: The 'RedCloth' native gem requires installed build tools.` As told by the insructions, you can download DevKit from http://rubyinstaller.org/downloads and follow the instructions at http://github.com/oneclick/rubyinstaller/wiki/Development-Kit. There're few things to note:<br />
 1. Under step 3. Extract Files, make sure the files are extracted in a permanent directory which is not directly under C:\, otherwise some files will be missing and the installation would fail.<br />
