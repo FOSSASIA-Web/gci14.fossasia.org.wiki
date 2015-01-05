@@ -1,6 +1,6 @@
 ### Preparation:
 
-Get a local copy of fossasia.github.io (fork and clone).  There is a file called 'Gemfile' in the root, this is required for installing and configuring the gem.
+Get a local copy of fossasia.github.io (fork and clone).  There is a file called 'Gemfile' in the root, this is for bundler that `bundle install` will install every gem in the gemfile.
 
 ### Steps:
 
