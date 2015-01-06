@@ -19,7 +19,7 @@ When you succeed, you should see at the end of your command lines <br />`Using b
 
 ### Linting
 
-Inside the project folder, run `npm install` which installs the Node Package Manager. Then install Gulp http://gulpjs.com/
+Inside the project folder, run `npm install` which will install the required dependencies. Then install Gulp http://gulpjs.com/
 
 After that, run `gulp`. Now you are linting using the configuration inside gulpfile.js (and .jscsrc) exactly the way travis does it.
 
