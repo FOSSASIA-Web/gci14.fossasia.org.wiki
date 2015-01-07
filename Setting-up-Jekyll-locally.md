@@ -4,7 +4,7 @@ Get a local copy of fossasia.github.io (fork and clone).
 
 Install [node.js](http://nodejs.org/download/) and [Ruby](https://www.ruby-lang.org/en/downloads/).
 
-## Steps:
+## Serving
 
 
 We'll first need to install [Bundler](http://bundler.io/), which is a package manager for Ruby. Run `gem install bundler` in the command line.
