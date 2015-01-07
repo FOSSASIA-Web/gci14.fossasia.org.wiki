@@ -1,22 +1,13 @@
-### Welcome to the FOSSASIA Code-In wiki!
+# Welcome to the FOSSASIA Code-In wiki!
 
-GCI (Google Code-In) is annual contest sponsored by Google, which directed for students of middle and secondary schools. 
-Students have to be between 13 and 17 years old, they also have to upload parental consent and document, which proofs their attendance to pre-university institution.
-Main goal of contest is to propagate open-source idea between young people and give them possibility to solve tasks for partnering organizations.
+[Google Code-in](http://www.google-melange.com/gci/homepage/google/gci2014) is an annual contest sponsored by Google, aimed towards 13-17 year olds, to foster in them an interest in developing for the open source community.
 
-There 5 kinds of tasks:
+Five type of tasks exist for Google Code-in:
 
-a) Code
+1. Code
+2. Documentation/Training
+3. Outreach/research
+4. Quality assurance
+5. User interface
 
-
-b) Documentation/Training
-
-c) Outreach/research
-
-d) Quality assurance
-
-e) User interface
-
-For solving tasks students can get many prizes. Grand Prize is founded by Google four-day trip to San Francisco and Google headquaters.
-
-Contest is hosted on Melange system. Its website is: [Melange System](http://www.google-melange.com/gci/homepage/google/gci2014)
+FOSSASIA is the top Free and Open Source technology event in Asia for developers, start-ups, and contributors. Projects at FOSSASIA range from open hardware, to design, graphics and software. FOSSASIA was established in 2009.
